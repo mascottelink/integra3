@@ -1,0 +1,119 @@
+/* ====== BASE ====== */
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f5f7fa;
+}
+
+.pet-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+/* Contenedor principal */
+.pet-container {
+  width: 100%;
+  max-width: 420px; /* tamaño tipo móvil */
+  text-align: center;
+  position: relative;
+}
+
+/* Flecha */
+.back-btn {
+  position: absolute;
+  left: 0;
+  top: 0;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+/* Título */
+.title {
+  font-size: 24px;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+/* Tarjeta azul */
+.pet-card {
+  background: #59d3ff;
+  padding: 30px 25px 35px;
+  border-radius: 40px 40px 20px 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+/* Foto */
+.photo-upload img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  background: white;
+  padding: 8px;
+  object-fit: cover;
+}
+
+.photo-upload button {
+  margin-top: 10px;
+  background: #ffffff;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+/* Inputs */
+.pet-card input {
+  width: 100%;
+  padding: 14px 18px;
+  margin-top: 14px;
+  border-radius: 25px;
+  border: none;
+  font-size: 14px;
+  outline: none;
+}
+
+/* Botón registrar */
+.register-btn {
+  margin-top: 25px;
+  padding: 12px 30px;
+  border-radius: 10px;
+  border: 1px solid #999;
+  background: #eaeaea;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+/* ====== VERSIÓN ESCRITORIO ====== */
+@media (min-width: 768px) {
+  .pet-container {
+    max-width: 650px; /* más ancho en web */
+  }
+
+  .title {
+    font-size: 28px;
+  }
+
+  .pet-card {
+    padding: 40px 60px 45px;
+    border-radius: 50px;
+  }
+
+  .pet-card input {
+    font-size: 16px;
+    padding: 16px 22px;
+  }
+
+  .photo-upload img {
+    width: 120px;
+    height: 120px;
+  }
+
+  .register-btn {
+    font-size: 16px;
+    padding: 14px 40px;
+  }
+}
